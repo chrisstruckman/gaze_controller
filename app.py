@@ -8,6 +8,7 @@ import os
 import argparse
 
 
+
 def resize_image(image, width, height):
     dims = (width, height)
     resized_image = cv2.resize(image, dims, interpolation=cv2.INTER_AREA)
